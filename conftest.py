@@ -8,6 +8,5 @@ def browser():
     driver = webdriver.Chrome(options=options)
     driver.maximize_window()
     driver.set_window_size(1920, 1080) 
-    
     yield driver
     driver.quit()
