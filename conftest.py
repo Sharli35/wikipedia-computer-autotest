@@ -5,8 +5,8 @@ from selenium.webdriver.chrome.options import Options
 @pytest.fixture(scope="function")
 def browser():
     options = Options()
-    driver = webdriver.Chrome(options=options)
+    driver = webdriver.Edge()
     driver.maximize_window()
-    driver.set_window_size(1920, 1080) 
+    driver.implicitly_wait(5)
     yield driver
     driver.quit()
